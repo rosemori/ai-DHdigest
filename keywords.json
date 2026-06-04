@@ -1,0 +1,39 @@
+{
+  "project_name": "AI Research Scout",
+  "field_description": "interdisciplinary scientific research across any user-defined field",
+  "interest_profile": "Papers that contain novel mechanisms, emerging methods, surprising applications, useful datasets, translational potential, or future-facing research ideas.",
+  "contact_email": "your_email@example.com",
+  "review_probability": 0.2,
+  "per_page": 5,
+  "max_page": 10,
+  "sort_modes": [
+    "publication_date:desc",
+    "publication_date:desc",
+    "publication_date:desc",
+    "cited_by_count:desc"
+  ],
+  "research_topics": [
+    "AI for science",
+    "machine learning scientific discovery",
+    "automated research workflow",
+    "scientific foundation models",
+    "robotic laboratory automation",
+    "digital twin scientific research",
+    "computational materials discovery",
+    "AI drug discovery",
+    "bioinformatics machine learning",
+    "climate technology research",
+    "renewable energy materials",
+    "soft robotics",
+    "human computer interaction AI",
+    "knowledge graph scientific discovery",
+    "multimodal AI science"
+  ],
+  "review_topics": [
+    "review AI for science",
+    "review machine learning scientific discovery",
+    "review autonomous laboratory",
+    "review foundation models science",
+    "review computational materials discovery"
+  ]
+}
