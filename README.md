@@ -4,6 +4,8 @@ A configurable, autonomous AI-powered literature scouting system for researchers
 
 AI Research Scout searches scientific papers, analyzes them with GPT, sends engaging Telegram summaries, and archives results into a Notion database. Users can customize the research field by editing a single `keywords.json` file, without changing the main Python pipeline.
 
+This fork is configured for Digital Humanities. Its separate local Codex workflow writes a weekly digest to an Obsidian vault; see [`CODEX_AUTOMATION.md`](CODEX_AUTOMATION.md). The Python/Railway pipeline described below continues to use Notion and Telegram.
+
 ## Why this exists
 
 Researchers are overwhelmed by the speed and volume of scientific literature. Traditional recommendation systems often rely on citations, journal prestige, or broad keyword matching, which can miss early, unusual, or interdisciplinary ideas.
