@@ -252,7 +252,7 @@ Search mode: {paper_mode}
 Search query: {query}
 User interest profile: {INTEREST_PROFILE}
 
-Your job is not only to summarise the paper, but to make it interesting enough that a researcher would want to open it.
+Your job is not only to summarise the paper, but to explain why a humanities researcher may want to open it.
 
 Write in a concise, engaging research-scout style.
 Every field must contain at least one useful sentence.
@@ -261,10 +261,10 @@ Do not write "N/A".
 If the abstract is limited, infer cautiously from the title and say "Based on the title...".
 
 Focus on:
-- core scientific mechanism or concept
-- method or technical strategy
-- novelty or scientific tension
-- potential application
+- central argument, research question, or concept
+- method, evidence, corpus, dataset, or digital tool
+- new contribution or interpretive insight
+- potential reuse in another humanities project
 - limitation or caution
 - why a researcher in this field may want to read the full paper
 
@@ -276,11 +276,11 @@ Use exactly these fields:
 {{
   "title": "",
   "hook": "A curiosity-driven one-sentence hook explaining why this paper is worth opening.",
-  "field": "The scientific field or topic area this paper belongs to.",
-  "method": "A useful sentence describing the method, model, material, dataset, or experimental/computational strategy.",
-  "mechanism": "A useful sentence describing the core mechanism, principle, or idea.",
-  "innovation": "A useful sentence describing what is scientifically exciting or unusual.",
-  "application": "A useful sentence describing potential applications or impact.",
+  "field": "The humanities field or topic area this paper belongs to.",
+  "method": "A useful sentence describing the method, corpus, evidence, model, dataset, or digital tool.",
+  "mechanism": "A useful sentence describing the central argument, principle, or idea.",
+  "innovation": "A useful sentence describing the paper's new contribution or interpretive insight.",
+  "application": "A useful sentence describing potential reuse, applications, or impact.",
   "limitation": "A useful sentence describing a likely limitation, caution, or missing validation.",
   "why_read": "A useful sentence explaining why a researcher may want to read it.",
   "relevance_score": 0
@@ -317,11 +317,11 @@ Abstract or title:
 
     defaults = {
         "title": "Untitled",
-        "hook": "This paper may contain a useful research idea worth checking.",
+        "hook": "This paper may contain a useful humanities research idea worth checking.",
         "field": FIELD_DESCRIPTION,
         "method": "The method or strategy was not clearly specified in the available abstract/title.",
         "mechanism": "The core mechanism was not clearly specified, so the full paper may be needed.",
-        "innovation": "The novelty is not fully clear from the available text, but it may still be relevant.",
+        "innovation": "The contribution is not fully clear from the available text, but it may still be relevant.",
         "application": "The application may relate to the selected research profile.",
         "limitation": "A likely limitation is that more validation may be needed to assess real-world significance.",
         "why_read": "It may provide a useful idea, method, or comparison point for future research.",
@@ -512,10 +512,10 @@ def main():
 📚 Journal:
 {journal} ({year})
 
-🔥 What is exciting:
+🔥 Key contribution:
 {data.get("innovation", "No innovation summary generated.")}
 
-⚙️ Core idea / mechanism:
+⚙️ Core argument / idea:
 {data.get("mechanism", "No mechanism summary generated.")}
 
 🧪 Field / method:
