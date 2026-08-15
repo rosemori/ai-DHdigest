@@ -1,8 +1,8 @@
-# AI Research Scout
+# AI Research Scout: DH Digest
 
-A configurable, autonomous AI-powered literature scouting system for researchers in any field.
+A configurable, autonomous AI-powered literature scouting system for researchers.
 
-AI Research Scout searches scientific papers, analyzes them with GPT, sends engaging Telegram summaries, and archives results into a Notion database. Users can customize the research field by editing a single `keywords.json` file, without changing the main Python pipeline.
+AI Research Scout searches scientific papers, analyzes them with GPT, sends engaging Telegram summaries, and archives results into a Notion/Obsidian database. Users can customize the research field by editing a single `keywords.json` file, without changing the main Python pipeline.
 
 ## Why this exists
 
@@ -17,7 +17,7 @@ AI Research Scout is designed as a lightweight personal research agent that cont
 * Analyzes papers with OpenAI GPT
 * Generates concise research-scout style summaries
 * Sends Telegram notifications
-* Archives results into Notion
+* Archives results into Notion/Obsidian
 * Runs locally or in the cloud with Railway cron jobs
 * Supports any research field through `keywords.json`
 
@@ -31,16 +31,6 @@ keywords.json
 
 To customize the bot for your own field, edit this file.
 
-Example fields you could configure:
-
-* cancer research
-* civil engineering
-* AI education
-* ophthalmology
-* robotics
-* materials science
-* neuroscience
-* climate science
 
 ## How to add or edit keywords
 
@@ -247,15 +237,3 @@ __pycache__/
 output.log
 error.log
 ```
-
-## Future directions
-
-* Multiple user profiles
-* WeChat / enterprise WeCom push support
-* Novelty score
-* Hidden gem detection
-* Weekly research digest
-* Figure and graphical abstract analysis
-* Citation graph expansion
-* Research idea generation
-* Web dashboard
