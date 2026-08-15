@@ -74,7 +74,7 @@ def load_keyword_profile(keyword_file):
 
 
 PROFILE = load_keyword_profile(KEYWORD_FILE)
-PROJECT_NAME = PROFILE.get("project_name", "AI Research Scout")
+PROJECT_NAME = PROFILE.get("project_name", "ai-DHdigest")
 FIELD_DESCRIPTION = PROFILE.get("field_description", "interdisciplinary scientific research")
 INTEREST_PROFILE = PROFILE.get("interest_profile", "scientifically interesting and useful papers")
 RESEARCH_TOPICS = PROFILE["research_topics"]

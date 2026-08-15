@@ -1,8 +1,8 @@
-# AI Research Scout
+# ai-DHdigest
 
 A configurable, autonomous AI-powered literature scouting system for researchers in any field.
 
-AI Research Scout searches scientific papers, analyzes them with GPT, sends engaging Telegram summaries, and archives results into a Notion database. Users can customize the research field by editing a single `keywords.json` file, without changing the main Python pipeline.
+ai-DHdigest searches scholarly papers, analyzes them with GPT, sends engaging Telegram summaries, and archives results into a Notion database. Users can customize the research field by editing a single `keywords.json` file, without changing the main Python pipeline.
 
 This fork is configured for Digital Humanities. Its separate local Codex workflow writes a weekly digest to an Obsidian vault; see [`CODEX_AUTOMATION.md`](CODEX_AUTOMATION.md). The Python/Railway pipeline described below continues to use Notion and Telegram.
 
@@ -10,7 +10,7 @@ This fork is configured for Digital Humanities. Its separate local Codex workflo
 
 Researchers are overwhelmed by the speed and volume of scientific literature. Traditional recommendation systems often rely on citations, journal prestige, or broad keyword matching, which can miss early, unusual, or interdisciplinary ideas.
 
-AI Research Scout is designed as a lightweight personal research agent that continuously searches, filters, analyzes, and delivers potentially interesting scientific papers into a daily research workflow.
+ai-DHdigest is designed as a lightweight personal research agent that continuously searches, filters, analyzes, and delivers potentially interesting papers into a research workflow.
 
 ## What it does
 
@@ -56,7 +56,7 @@ You will see sections such as:
 
 ```json
 {
-  "project_name": "AI Research Scout",
+  "project_name": "ai-DHdigest",
   "field_description": "A configurable research discovery profile.",
   "interest_profile": "Find emerging, interdisciplinary, and high-potential research papers.",
   "research_topics": [
@@ -144,7 +144,7 @@ Railway cloud cron job
 ## Example Telegram output
 
 ```text
-AI Research Scout
+ai-DHdigest
 
 Why this may be worth reading:
 This paper introduces a potentially useful mechanism that may inspire future research in the selected field.
@@ -161,8 +161,8 @@ The paper may provide a design principle, method, or comparison point for future
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ai-research-scout.git
-cd ai-research-scout
+git clone https://github.com/YOUR_USERNAME/ai-DHdigest.git
+cd ai-DHdigest
 ```
 
 Create and activate a virtual environment:
